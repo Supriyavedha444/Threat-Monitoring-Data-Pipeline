@@ -1,0 +1,4 @@
+snowflake-connector-python
+apache-airflow
+boto3
+pandas
